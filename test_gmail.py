@@ -4,6 +4,7 @@ Run this to verify your Gmail setup works correctly.
 """
 
 import os
+import pandas
 from gmail_handler import GmailHandler
 
 
